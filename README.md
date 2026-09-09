@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Srijan Thanga Ramanesh M</h1>
 
-<h3 align="center">A 2nd-Year CSE Student exploring Full-Stack Development, Data Science, and Systems Engineering.</h3>
+<h3 align="center">A 3rd-Year CSE Student exploring Full-Stack Development, Data Science, and Systems Engineering.</h3>
 
 <p align="center">
   I am a curious developer who loves building end-to-end applications and bridging the gap between software and hardware. I am currently focused on expanding my full-stack capabilities, training machine learning models, and experimenting with deterministic embedded systems.
